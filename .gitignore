@@ -1,0 +1,9 @@
+# Build artifacts — rebuildable, don't commit
+*.exe
+*.o
+*.obj
+*.ilk
+*pbd
+build/
+.vscode/
+.idea/
